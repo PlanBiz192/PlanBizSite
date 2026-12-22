@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PlanBiz — ремонт под контролем</title>
+  <meta name="description" content="PlanBiz — приложение для iPhone, которое собирает ремонт в одном месте: планировка, смета, задачи, покупки, бюджет и отчёты для клиента. Без регистрации, работает офлайн.">
+  <meta name="theme-color" content="#F5F3EF">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PlanBiz — ремонт под контролем">
+  <meta property="og:description" content="Планировка, смета, задачи, покупки и бюджет ремонта — в одном приложении для iPhone.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="tape" aria-hidden="true">
+  <div class="tape__fill"></div>
+  <div class="tape__hook"></div>
+  <div class="tape__label">0,00 м</div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top"><img src="assets/icon.png" alt="" width="34" height="34">PlanBiz</a>
+  <ul class="nav__links">
+    <li><a href="#how">Как это работает</a></li>
+    <li><a href="#features">Возможности</a></li>
+    <li><a href="#privacy">Конфиденциальность</a></li>
+    <li><a href="#gallery">Скриншоты</a></li>
+  </ul>
+  <a class="btn btn--accent" href="#download">Скачать</a>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="eyebrow"><i></i>Приложение для iPhone</span>
+        <h1><span class="word"><span>Ремонт</span></span> <span class="word"><span>под</span></span> <span class="word"><span><em>контролем</em></span></span></h1>
+        <p class="lead">Планировка, смета, задачи, покупки и бюджет — в одном аккуратном приложении. Для тех, кто делает ремонт себе, и для тех, кто ведёт объекты клиентов.</p>
+        <div class="hero__cta">
+          <a class="appstore" data-appstore href="#download" aria-label="PlanBiz в App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.38-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+            <span><small data-appstore-caption>Скоро в</small><b>App Store</b></span>
+          </a>
+          <a class="btn btn--ghost" href="#how">Как это работает ↓</a>
+        </div>
+        <div class="hero__facts">
+          <span class="fact"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Без регистрации</span>
+          <span class="fact"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Работает офлайн</span>
+          <span class="fact"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Данные на вашем iPhone</span>
+        </div>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <svg class="blueprint" id="blueprint" viewBox="-40 -40 1040 1040">
+          <!-- размерные линии -->
+          <g>
+            <line class="dim" x1="50" y1="-6" x2="950" y2="-6"/><line class="dim" x1="50" y1="-18" x2="50" y2="6"/><line class="dim" x1="950" y1="-18" x2="950" y2="6"/>
+            <text class="dimtext" x="500" y="-18" text-anchor="middle">9,00 м</text>
+            <line class="dim" x1="-6" y1="50" x2="-6" y2="950"/><line class="dim" x1="-18" y1="50" x2="6" y2="50"/><line class="dim" x1="-18" y1="950" x2="6" y2="950"/>
+            <text class="dimtext" x="-18" y="500" text-anchor="middle" transform="rotate(-90 -18 500)">9,00 м</text>
+          </g>
+          <!-- помещения -->
+          <rect class="room" x="50"  y="50"  width="520" height="440" fill="#F4EBDC"/>
+          <rect class="room" x="570" y="50"  width="380" height="440" fill="#F4EBDC"/>
+          <rect class="room" x="50"  y="490" width="900" height="140" fill="#E6EEF8"/>
+          <rect class="room" x="50"  y="630" width="420" height="320" fill="#E3F2EA"/>
+          <rect class="room" x="470" y="630" width="280" height="320" fill="#E6EEF8"/>
+          <rect class="room" x="750" y="630" width="200" height="320" fill="#FCF1DC"/>
+          <!-- стены -->
+          <path class="wall" d="M50 50 H950 V950 H50 Z"/>
+          <path class="wall" d="M570 50 V490 M50 490 H950 M50 630 H950 M470 630 V950 M750 630 V950"/>
+          <!-- проёмы -->
+          <line class="opening" x1="310" y1="50" x2="490" y2="50"/>
+          <line class="opening" x1="760" y1="50" x2="920" y2="50"/>
+          <line class="opening" x1="200" y1="950" x2="380" y2="950"/>
+          <line class="opening" x1="550" y1="950" x2="690" y2="950"/>
+          <line class="opening" x1="50" y1="530" x2="50" y2="600" style="stroke:#D9542B"/>
+          <!-- подписи -->
+          <text class="label" x="310" y="262" text-anchor="middle">Гостиная</text><text class="area" x="310" y="294" text-anchor="middle">22,88 м²</text>
+          <text class="label" x="760" y="262" text-anchor="middle">Кухня</text><text class="area" x="760" y="294" text-anchor="middle">16,72 м²</text>
+          <text class="label" x="500" y="562" text-anchor="middle">Прихожая</text><text class="area" x="500" y="594" text-anchor="middle">12,60 м²</text>
+          <text class="label" x="260" y="782" text-anchor="middle">Спальня</text><text class="area" x="260" y="814" text-anchor="middle">13,44 м²</text>
+          <text class="label" x="610" y="782" text-anchor="middle">Детская</text><text class="area" x="610" y="814" text-anchor="middle">8,96 м²</text>
+          <text class="label" x="850" y="782" text-anchor="middle">Ванная</text><text class="area" x="850" y="814" text-anchor="middle">6,40 м²</text>
+        </svg>
+
+        <div class="phone" id="heroPhone">
+          <div class="phone__screen">
+            <div class="phone__island"></div>
+            <img class="is-active" src="assets/screens/dashboard.jpg" alt="Экран «Сегодня» в PlanBiz" width="660" height="1434">
+          </div>
+        </div>
+
+        <div class="sticker sticker--a"><span class="dot" style="background:var(--green)">%</span><span><small>Потрачено из бюджета</small><b data-count="39" data-suffix="%">0%</b></span></div>
+        <div class="sticker sticker--b"><span class="dot" style="background:var(--accent)">м²</span><span><small>6 помещений</small><b data-count="81" data-suffix=" м²">0 м²</b></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Планировка</span><span>Смета</span><span>Задачи</span><span>Этапы</span><span>Покупки</span><span>Финансы</span><span>Счета</span><span>Фото до и после</span><span>Отчёт клиенту</span><span>Каталог материалов</span><span>Магазины рядом</span><span>Калькуляторы</span>
+      <span>Планировка</span><span>Смета</span><span>Задачи</span><span>Этапы</span><span>Покупки</span><span>Финансы</span><span>Счета</span><span>Фото до и после</span><span>Отчёт клиенту</span><span>Каталог материалов</span><span>Магазины рядом</span><span>Калькуляторы</span>
+    </div>
+  </div>
+
+  <!-- КАК ЭТО РАБОТАЕТ -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <p class="kicker reveal">Как это работает</p>
+      <h2 class="h2 reveal">От чертежа до <em>последней розетки</em></h2>
+      <p class="lead reveal">Четыре шага, после которых ремонт перестаёт быть хаосом из заметок, чеков и переписок.</p>
+
+      <div class="how">
+        <div class="how__phone">
+          <div class="how__ring"></div>
+          <div class="how__ring how__ring--2"></div>
+          <div class="phone" id="howPhone">
+            <div class="phone__screen">
+              <div class="phone__island"></div>
+              <img class="is-active" data-step="0" src="assets/screens/plan.jpg" alt="Планировка квартиры" loading="lazy" width="660" height="1434">
+              <img data-step="1" src="assets/screens/estimate.jpg" alt="Смета по помещениям" loading="lazy" width="660" height="1434">
+              <img data-step="2" src="assets/screens/tasks.jpg" alt="Задачи по этапам" loading="lazy" width="660" height="1434">
+              <img data-step="3" src="assets/screens/finance.jpg" alt="Финансы проекта" loading="lazy" width="660" height="1434">
+            </div>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-step="0">
+            <div class="step__num"><span>01</span>Планировка</div>
+            <h3>Нарисуйте квартиру пальцем</h3>
+            <p>Добавьте комнаты, двери и окна в редакторе плана. Площадь пола, стен и периметр приложение посчитает само.</p>
+            <ul><li>Помещения, проёмы и размеры</li><li>Экспорт плана в PNG и PDF</li></ul>
+            <img class="step__shot" src="assets/screens/plan.jpg" alt="" loading="lazy">
+          </li>
+          <li class="step" data-step="1">
+            <div class="step__num"><span>02</span>Смета</div>
+            <h3>Получите смету за минуту</h3>
+            <p>Выберите покрытия для пола и стен — PlanBiz подберёт количество материала с запасом и покажет ориентировочную стоимость.</p>
+            <ul><li>Справочные цены из каталога</li><li>Всё сразу — в список покупок</li></ul>
+            <img class="step__shot" src="assets/screens/estimate.jpg" alt="" loading="lazy">
+          </li>
+          <li class="step" data-step="2">
+            <div class="step__num"><span>03</span>Задачи</div>
+            <h3>Разложите работы по этапам</h3>
+            <p>Черновая отделка, электрика, сантехника — у каждой задачи свой исполнитель, срок и стоимость. Просроченное видно сразу.</p>
+            <ul><li>Календарь и ежедневная сводка</li><li>Напоминания о сроках и оплатах</li></ul>
+            <img class="step__shot" src="assets/screens/tasks.jpg" alt="" loading="lazy">
+          </li>
+          <li class="step" data-step="3">
+            <div class="step__num"><span>04</span>Бюджет</div>
+            <h3>Следите за каждым рублём</h3>
+            <p>Расходы по категориям, неоплаченные счета и остаток бюджета. Отсканируйте чек — сумма подставится сама.</p>
+            <ul><li>Счета клиенту и статусы оплат</li><li>Экспорт расходов в CSV</li></ul>
+            <img class="step__shot" src="assets/screens/finance.jpg" alt="" loading="lazy">
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ВОЗМОЖНОСТИ -->
+  <section class="section" id="features" style="padding-top:40px">
+    <div class="wrap">
+      <p class="kicker reveal">Возможности</p>
+      <h2 class="h2 reveal">Всё, что обычно живёт <em>в десяти местах</em></h2>
+
+      <div class="features">
+        <article class="card card--wide card--dark reveal" data-tilt>
+          <div class="card__icon" style="background:rgba(240,112,63,.16);color:var(--accent-2)"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></div>
+          <h3>Объекты как на ладони</h3>
+          <p>Бюджет, сроки и прогресс каждого объекта в одной карточке. Ведите сразу несколько квартир — для себя или для клиентов.</p>
+          <div class="card__media"><img src="assets/screens/project.jpg" alt="Карточка объекта" loading="lazy"></div>
+        </article>
+        <article class="card card--tall card--accent reveal" data-tilt style="--d:.08s">
+          <div class="card__icon" style="background:rgba(255,255,255,.18)"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+          <h3>Список покупок</h3>
+          <p>С ценами, магазинами и сроками. Группировка по магазинам — чтобы купить всё за одну поездку.</p>
+          <div class="card__media"><img src="assets/screens/purchases.jpg" alt="Список покупок" loading="lazy"></div>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card__icon" style="background:var(--accent-soft);color:var(--accent)"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg></div>
+          <h3>Отчёт клиенту</h3>
+          <p>Этапы, смета и фото — в аккуратном PDF, который не стыдно отправить заказчику.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:.08s">
+          <div class="card__icon" style="background:#E3F2EA;color:var(--green)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
+          <h3>Фото до и после</h3>
+          <p>Снимки по комнатам, сканы документов и чеков. Сравнение «до / после» с ползунком.</p>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card__icon" style="background:#E6EEF8;color:var(--blue)"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+          <h3>Магазины рядом</h3>
+          <p>Строительные магазины на карте и напоминание о покупке, когда вы оказываетесь рядом.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:.08s">
+          <div class="card__icon" style="background:#EEE8F7;color:var(--purple)"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg></div>
+          <h3>Калькуляторы</h3>
+          <p>Плитка, краска, обои, ламинат, стяжка, гипсокартон — сколько брать с учётом запаса и фасовки.</p>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card__icon" style="background:#FCF1DC;color:var(--yellow)"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>Команда под рукой</h3>
+          <p>Заказчики, прорабы и мастера. Звонок или сообщение — в один тап.</p>
+        </article>
+        <article class="card card--wide reveal" data-tilt style="--d:.08s">
+          <div style="display:flex;gap:40px;flex-wrap:wrap;align-items:flex-end">
+            <div><div class="counter" data-count="100" data-suffix="%">0%</div><p>ваших данных хранятся на iPhone</p></div>
+            <div><div class="counter" data-count="8">0</div><p>калькуляторов для отделки</p></div>
+            <div><div class="counter">0</div><p>аккаунтов и паролей — они не нужны</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНФИДЕНЦИАЛЬНОСТЬ -->
+  <section class="section privacy" id="privacy">
+    <svg class="vault" viewBox="0 0 520 520" aria-hidden="true">
+      <circle cx="260" cy="260" r="250" stroke-width="2" stroke-dasharray="4 10"/>
+      <circle cx="260" cy="260" r="190" stroke-width="2"/>
+      <circle cx="260" cy="260" r="130" stroke-width="2" stroke-dasharray="40 14"/>
+      <circle cx="260" cy="260" r="70" stroke-width="2"/>
+    </svg>
+    <div class="wrap">
+      <p class="kicker reveal">Конфиденциальность</p>
+      <h2 class="h2 reveal">Ваш ремонт — <em>только ваш</em></h2>
+      <p class="lead reveal">Адреса, суммы, контакты и фотографии хранятся на iPhone. Нет аккаунтов, нет нашего сервера, куда бы они уходили.</p>
+      <div class="privacy__grid">
+        <div class="lock reveal">
+          <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <h3>Хранится на устройстве</h3>
+          <p>Проекты, фото и документы лежат в памяти iPhone. Резервную копию вы делаете сами — и сами решаете, куда её сохранить.</p>
+        </div>
+        <div class="lock reveal" style="--d:.08s">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg>
+          <h3>Без регистрации</h3>
+          <p>Ни логина, ни пароля, ни почты. Открыли приложение — и работаете.</p>
+        </div>
+        <div class="lock reveal" style="--d:.16s">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3>Статистика — по желанию</h3>
+          <p>Анонимные отчёты о сбоях помогают нам чинить ошибки. Без содержимого проектов — и отключаются в настройках.</p>
+        </div>
+      </div>
+      <p class="reveal" style="margin-top:36px"><a class="btn btn--accent" href="privacy.html">Политика конфиденциальности →</a></p>
+    </div>
+  </section>
+
+  <!-- ГАЛЕРЕЯ -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <p class="kicker reveal">Скриншоты</p>
+      <h2 class="h2 reveal">Посмотрите <em>поближе</em></h2>
+      <p class="gallery__hint reveal">Потяните ленту</p>
+    </div>
+    <div class="gallery" id="galleryScroller">
+      <div class="gallery__track">
+        <img src="assets/shots/01-dashboard.jpg" alt="Ремонт под контролем" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/02-project.jpg" alt="Каждый объект как на ладони" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/03-plan.jpg" alt="Нарисуйте планировку" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/04-estimate.jpg" alt="Смета за минуту" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/05-tasks.jpg" alt="Задачи по этапам" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/06-purchases.jpg" alt="Список покупок" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/07-finance.jpg" alt="Бюджет без сюрпризов" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/08-client-report.jpg" alt="Отчёт клиенту в один тап" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/09-catalog.jpg" alt="Каталог материалов" loading="lazy" width="600" height="1304">
+        <img src="assets/shots/10-contacts.jpg" alt="Вся команда под рукой" loading="lazy" width="600" height="1304">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="download">
+    <div class="wrap">
+      <img class="cta__icon reveal" src="assets/icon.png" alt="Иконка PlanBiz" width="120" height="120">
+      <h2 class="h2 reveal">Начните ремонт <em>спокойно</em></h2>
+      <p class="lead reveal">PlanBiz бесплатно в App Store для iPhone с iOS 15 и новее.</p>
+      <div class="cta__row reveal">
+        <a class="appstore" data-appstore href="#download" aria-label="PlanBiz в App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.38-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+          <span><small data-appstore-caption>Скоро в</small><b>App Store</b></span>
+        </a>
+        <a class="btn btn--ghost" href="#" data-mail>Написать нам</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> PlanBiz Apps</span>
+    <nav>
+      <a href="terms.html">Условия использования</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="#" data-mail>Написать нам</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="cursor-cross" id="cross" aria-hidden="true"></div>
+<div class="cursor-readout" id="readout" aria-hidden="true">x 0,00 м · y 0,00 м</div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
